@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL GRILL DUBAI | The Epitome of Luxury Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="lang-en">
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">ROYAL<span>GRILL</span></div>
+            <ul class="nav-links">
+                <li><a href="#experience"><span class="en">Experience</span><span class="ar">التجربة</span></a></li>
+                <li><a href="#menu"><span class="en">Menu</span><span class="ar">القائمة</span></a></li>
+                <li><a href="#reviews"><span class="en">Reviews</span><span class="ar">الآراء</span></a></li>
+                <li><a href="#contact"><span class="en">Contact</span><span class="ar">اتصل بنا</span></a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-switcher">
+                    <button onclick="setLanguage('en')" id="btn-en" class="active">EN</button>
+                    <span>/</span>
+                    <button onclick="setLanguage('ar')" id="btn-ar">AR</button>
+                </div>
+                <a href="#reservation" class="btn-gold-nav"><span class="en">Book a Table</span><span class="ar">احجز الآن</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="gold-tag"><span class="en">Est. 1998 • Downtown Dubai</span><span class="ar">تأسس عام ١٩٩٨ • داون تاون دبي</span></span>
+            <h1>
+                <span class="en">A CULINARY JOURNEY <br> BEYOND LIMITS</span>
+                <span class="ar">رحلة طهي <br> تتجاوز الحدود</span>
+            </h1>
+            <div class="gold-divider"></div>
+            <p class="hero-subtitle">
+                <span class="en">Indulge in an atmosphere where every detail is designed for perfection.</span>
+                <span class="ar">انغمس في أجواء حيث تم تصميم كل التفاصيل من أجل الكمال.</span>
+            </p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn-primary"><span class="en">Explore Menu</span><span class="ar">استكشف القائمة</span></a>
+                <a href="#reservation" class="btn-secondary"><span class="en">Private Dining</span><span class="ar">عشاء خاص</span></a>
+            </div>
+        </div>
+    </header>
+
+    <section id="experience" class="section-padding dark-bg">
+        <div class="container flex-box">
+            <div class="text-side">
+                <h4 class="gold-text"><span class="en">The Philosophy</span><span class="ar">الفلسفة</span></h4>
+                <h2><span class="en">Excellence In Every Bite</span><span class="ar">التميز في كل قمة</span></h2>
+                <p>
+                    <span class="en">Founded in the golden heart of the Emirates, Royal Grill has redefined the concept of luxury dining. We source the rarest ingredients from around the world to create a fusion of heritage and innovation.</span>
+                    <span class="ar">تأسس رويال جريل في القلب الذهبي للإمارات، وقد أعاد تعريف مفهوم العشاء الفاخر. نحن نستورد أندر المكونات من جميع أنحاء العالم لنخلق مزيجاً من الأصالة والابتكار.</span>
+                </p>
+            </div>
+            <div class="image-side">
+                <div class="img-frame">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1000" alt="Luxury Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section-padding gray-bg">
+        <div class="container">
+            <h2 class="text-center"><span class="en">Chef's Signature Selection</span><span class="ar">مختارات الشيف المميزة</span></h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-info">
+                        <h3><span class="en">24K Gold Wagyu Steak</span><span class="ar">ستيك واجيو الذهب</span></h3>
+                        <p><span class="en">Grade A5 Wagyu wrapped in edible gold.</span><span class="ar">واجيو من الدرجة الأولى مغطى بالذهب.</span></p>
+                    </div>
+                    <span class="menu-price">AED 550</span>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-info">
+                        <h3><span class="en">Imperial Beluga Caviar</span><span class="ar">كافيار إمبراطوري</span></h3>
+                        <p><span class="en">Served with traditional blinis and silver.</span><span class="ar">يقدم مع البليني التقليدي والفضة.</span></p>
+                    </div>
+                    <span class="menu-price">AED 920</span>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-info">
+                        <h3><span class="en">Black Truffle Risotto</span><span class="ar">ريزوتو الكمأة السوداء</span></h3>
+                        <p><span class="en">Creamy Acquerello rice with fresh truffles.</span><span class="ar">أرز أكويريلو كريمي مع الكمأة الطازجة.</span></p>
+                    </div>
+                    <span class="menu-price">AED 210</span>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-info">
+                        <h3><span class="en">Oman Blue Lobster</span><span class="ar">لوبستر عمان الأزرق</span></h3>
+                        <p><span class="en">Butter poached with saffron reduction.</span><span class="ar">مطبوخ بالزبدة مع تقليل الزعفران.</span></p>
+                    </div>
+                    <span class="menu-price">AED 385</span>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-info">
+                        <h3><span class="en">Pistachio Herb Lamb</span><span class="ar">لحم الضأن بالفستق</span></h3>
+                        <p><span class="en">Slow-roasted with mountain herbs.</span><span class="ar">محمص ببطء مع أعشاب الجبال.</span></p>
+                    </div>
+                    <span class="menu-price">AED 240</span>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-info">
+                        <h3><span class="en">Wild Saffron Sea Bass</span><span class="ar">سيباس بالزعفران البري</span></h3>
+                        <p><span class="en">Pan-seared with citrus and gold salt.</span><span class="ar">مشوي مع الحمضيات وملح الذهب.</span></p>
+                    </div>
+                    <span class="menu-price">AED 275</span>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-info">
+                        <h3><span class="en">Wagyu Beef Carpaccio</span><span class="ar">كارباتشيو لحم الواجيو</span></h3>
+                        <p><span class="en">Thinly sliced with 30-year balsamic.</span><span class="ar">شرائح رقيقة مع بلسميك عمره ٣٠ عاماً.</span></p>
+                    </div>
+                    <span class="menu-price">AED 165</span>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-info">
+                        <h3><span class="en">Royal Chocolate Sphere</span><span class="ar">كرة الشوكولاتة الملكية</span></h3>
+                        <p><span class="en">Dark chocolate with gold leaf and hazelnut.</span><span class="ar">شوكولاتة داكنة مع ورق الذهب والبندق.</span></p>
+                    </div>
+                    <span class="menu-price">AED 110</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="section-padding dark-bg">
+        <div class="container">
+            <h2 class="text-center"><span class="en">Guest Experiences</span><span class="ar">تجارب الضيوف</span></h2>
+            <div class="reviews-grid">
+                <div class="review-item">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">
+                        <span class="en">"An absolute masterpiece of a restaurant. The view of the Burj Khalifa combined with the A5 Wagyu is something you can only find in Dubai."</span>
+                        <span class="ar">"تحفة فنية مطلقة. الإطلالة على برج خليفة مع واجيو A5 هي شيء لا تجده إلا في دبي."</span>
+                    </p>
+                    <span class="review-author">— JONATHAN REED</span>
+                </div>
+                <div class="review-item">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">
+                        <span class="en">"Exquisite service and the finest ingredients I've ever tasted. The Arabic hospitality here is truly elevated to a global luxury standard."</span>
+                        <span class="ar">"خدمة رائعة وأجود المكونات التي تذوقتها على الإطلاق. الضيافة العربية هنا مرفوعة حقاً إلى مستوى الفخامة العالمي."</span>
+                    </p>
+                    <span class="review-author">— AMIRA AL-SAYED</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="section-padding gray-bg">
+        <div class="container-small">
+            <h2 class="text-center"><span class="en">VIP Reservations</span><span class="ar">حجوزات كبار الشخصيات</span></h2>
+            <p class="text-center section-sub"><span class="en">Book your private table today.</span><span class="ar">احجز طاولتك الخاصة اليوم.</span></p>
+            <form class="booking-form">
+                <div class="input-row">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="tel" placeholder="Mobile Number" required>
+                </div>
+                <div class="input-row">
+                    <input type="date" required>
+                    <select required>
+                        <option value="" disabled selected>Number of Guests</option>
+                        <option value="2">2 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="6+">Private Room (6+)</option>
+                    </select>
+                </div>
+                <textarea rows="4" placeholder="Special requirements or dietary restrictions..."></textarea>
+                <button type="submit" class="btn-primary-block"><span class="en">Request Table</span><span class="ar">اطلب طاولة</span></button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding dark-bg">
+        <div class="container flex-box">
+            <div class="contact-box">
+                <h4 class="gold-text"><span class="en">Contact Us</span><span class="ar">تواصل معنا</span></h4>
+                <h2><span class="en">Get In Touch</span><span class="ar">اتصل بنا</span></h2>
+                <div class="info-block">
+                    <h5><span class="en">Address</span><span class="ar">العنوان</span></h5>
+                    <p>Sheikh Mohammed bin Rashid Blvd, Downtown Dubai</p>
+                </div>
+                <div class="info-block">
+                    <h5><span class="en">Opening Hours</span><span class="ar">ساعات العمل</span></h5>
+                    <p>Mon - Sun: 6:00 PM - 2:00 AM</p>
+                </div>
+                <div class="info-block">
+                    <h5><span class="en">Reservation Line</span><span class="ar">خط الحجوزات</span></h5>
+                    <p>+971 4 888 8888</p>
+                </div>
+            </div>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.178510023447!2d55.27170131500918!3d25.19719698389617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f4334adcc9b0d%3A0x868b2f9748b56d39!2sBurj%20Khalifa!5e0!3m2!1sen!2sae!4v1622548483015!5m2!1sen!2sae" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <div class="logo">ROYAL<span>GRILL</span></div>
+            <p>DUBAI • LONDON • NEW YORK</p>
+            <div class="gold-divider" style="width: 40px; margin: 20px auto;"></div>
+            <p>© 2026 ROYAL GRILL GROUP. <span class="en">All Rights Reserved.</span><span class="ar">جميع الحقوق محفوظة.</span></p>
+        </div>
+    </footer>
+
+    <script>
+        function setLanguage(lang) {
+            document.body.className = 'lang-' + lang;
+            document.body.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+            document.querySelectorAll('.lang-switcher button').forEach(b => b.classList.remove('active'));
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
